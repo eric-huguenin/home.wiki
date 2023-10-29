@@ -1,6 +1,9 @@
 Welcome to the home wiki!
 # heaeder
 
+![pexels-serpstat-572056](https://github.com/eric-huguenin/home/assets/148840420/10a40335-9ca8-4b73-8293-f3ae4a36803c)
+
+
 ## header
 
 Information type | Description
