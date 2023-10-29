@@ -1,5 +1,6 @@
 Welcome to the home wiki!
 # heaeder
+![MS - Annotations for GA4 › Untitled Page 2023-10-09 14-18-08](https://github.com/eric-huguenin/home/assets/148840420/f8da6cfb-637e-4fe6-9d7a-c865cb963199)
 
 ![pexels-serpstat-572056](https://github.com/eric-huguenin/home/assets/148840420/10a40335-9ca8-4b73-8293-f3ae4a36803c)
 
