@@ -3,8 +3,9 @@ Welcome to the home wiki!
 
 ![pexels-serpstat-572056](https://github.com/eric-huguenin/home/assets/148840420/10a40335-9ca8-4b73-8293-f3ae4a36803c)
 
-
+https://github.com/eric-huguenin/home/blob/14620ec58a30a696ad379224245bf67c5b8c175d/rank%20tracker%20logo.png
 ## header
+![image](https://github.com/eric-huguenin/home/blob/main/rank%20tracker%20logo.png)
 
 Information type | Description
 -- | --
